@@ -2,6 +2,7 @@ import {BrowserRouter, Routes, Route} from 'react-router-dom'
 import Home from './pages/Home'
 import MoodPage from './pages/Moodpage'
 import GenrePage from './pages/GenrePage'
+import { Analytics } from "@vercel/analytics/next"
 
 function App(){
   return(
@@ -10,8 +11,9 @@ function App(){
       <Route path ="/" element={<Home/>}/>
       <Route path="/mood" element={<MoodPage />} />
       <Route path="/genre" element={<GenrePage />} />
-    </Routes>
+    </Routes><Analytics />
     </BrowserRouter>
+    
   )
 }
 
